@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">
+    <h1><span>Nagadasari chiru kumar</span></h1>
+  </div>
+
+  <nav class="nav">
+    <ul class="nav-list">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <button class="menu" aria-label="Toggle navigation">&#9776;</button>
+</header>
+
+ <!-- HERO SECTION -->
+ <section class="hero" id="home">
+
+ <!-- profile photo (fixed circle) -->
+  <div class="photo">
+    <img src="my portfolio.photo.jpeg" alt="profile photo">
+  </div>
+
+  <h2>CHIRU KUMAR</h2>
+  <p class="tagline">
+    B.Tech in Computer Science and Engineering<br>
+    Frontend Developer
+  </p>
+
+  <div class="buttons">
+    <button class="btn primary" onclick="scrollToContact()">Get In Touch</button>
+    <a class="btn outline" href="c:\Users\chiru\Documents\chiru kumar res.143.pdf"downloadrel="noopener">View My Resume</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="about-card">
+    <h3 class="about-title">About Me</h3>
+    <div class="about-underline"></div>
+
+    <p>
+      Motivated and detail-oriented Computer Science Engineering student with a strong foundation in programming 
+      languages and problem-solving. Passionate about learning emerging technologies and building efficient software 
+      solutions.
+    </p>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="section" id="education">
+  <div class="education-card">
+
+    <h3 class="education-heading">Education</h3>
+    <div class="education-underline"></div>
+
+    <h4 class="degree">B.Tech in Computer Science and Engineering</h4>
+
+    <p class="college">
+      srinivasa institute of techology and science
+    </p>
+
+    <p class="edu-line">
+      <span class="label">Year:</span>
+      <span class="highlight">2022 – 2026</span>
+    </p>
+
+    <p class="edu-line">
+      <span class="label">Percentage:</span>
+      <span class="highlight">85.4%</span>
+    </p>
+
+  </div>
+  <!-- 12TH CARD -->
+    <div class="education-card">
+      <h4 class="degree">Intermediate (12th)</h4>
+
+      <p class="college">
+         Sri Chaitanya Acadaemy Junior College
+      </p>
+
+      <p class="edu-line">
+        <span class="label">Year:</span>
+        <span class="highlight">2020 – 2022</span>
+      </p>
+
+      <p class="edu-line">
+        <span class="label">Percentage:</span>
+        <span class="highlight">55%</span>
+      </p>
+    </div>
+
+    <!-- 10TH CARD -->
+    <div class="education-card">
+      <h4 class="degree">Secondary School (10th)</h4>
+
+      <p class="college">
+       Nirmala English Medium High School
+      </p>
+
+      <p class="edu-line">
+        <span class="label">Year:</span>
+        <span class="highlight">2019 – 2020</span>
+      </p>
+
+      <p class="edu-line">
+        <span class="label">Percentage:</span>
+        <span class="highlight">98%</span>
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- SKILLS -->
+<section class="section" id="skills">
+  <h3>Skills & Expertise</h3>
+  <div class="underline"></div>
+
+  <div class="skills-grid">
+
+    <!-- Technical Skills Card -->
+    <div class="skill-card">
+      <h4><i class="fas fa-code"></i> Technical Skills</h4>
+      <ul>
+        <li>C Language</li>
+        <li>Python</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+    </div>
+
+    <!-- Professional Skills Card -->
+    <div class="skill-card">
+      <h4><i class="fas fa-users"></i> Professional Skills</h4>
+      <ul>
+        <li>Communication</li>
+        <li>Team Work</li>
+        <li>Problem Solving</li>
+        <li>Time Management</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="section">
+  <div class="card certifications-card">
+
+    <h3 class="cert-heading">Certifications</h3>
+    <div class="cert-underline"></div>
+
+    <ul class="cert-list">
+      <li>traffictelligence: traffic volume estimation with machine leaarning in AIML</li>
+      <li>Certified and successfully completed a training program in MSWord at Dits Technologies</li>
+      <li>NPTEL CERTIFICATE Introduction to environmental economics</li>
+      <li>Received a certificate for Paper Presentation on Cloud Computing and Edge Computing provided by ANNAMACHARYA COLLEGE</li>
+    </ul>
+
+  </div>
+</section>
+
+
+<!-- ACHIEVEMENTS -->
+<section class="section">
+  <div class="card achievements-card">
+    <h3 class="ach-heading">Achievements</h3>
+    <div class="ach-underline"></div>
+    <ul class="ach-list">
+      <li>Presented a technical paper presentation on Cloud Computing and Edge Computing</li>
+      <li>Secured 2nd Place in Academics program in B.TECH</li>
+      <li>Received an Award in Cultural Activities</li>
+    </ul>
+  </div>
+</section>
+
+<!-- GET IN TOUCH -->
+<section class="section contact-section" id="contact">
+  <h3>Get In Touch</h3>
+  <div class="underline"></div>
+
+  <div class="contact-grid">
+
+    <!-- Contact Information -->
+    <div class="contact-info">
+      <h4>Contact Information</h4>
+
+      <div class="contact-row">
+        <i class="fas fa-envelope"></i>
+        <div class="contact-text">
+          <span>Email</span>
+          <p>chiru7154@gmail.com</p>
+        </div>
+      </div>
+
+      <div class="contact-row">
+        <i class="fas fa-phone"></i>
+        <div class="contact-text">
+          <span>Phone</span>
+          <p>+91 8978196619</p>
+        </div>
+      </div>
+
+      <div class="contact-row">
+        <i class="fas fa-location-dot"></i>
+        <div class="contact-text">
+          <span>Location</span>
+          <p>Kadapa, Andhra Pradesh, India</p>
+        </div>
+      </div>
+
+      <div class="social-icons">
+        <a href="https://github.com/Nagadasarichirukumar" target="_blank">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/chiru-kumar-748127332//?trk=li_LOL_DA_global_careers_jobsgtm_otwGeneral_res_Sep2023_dav5" target="_blank">
+          <i class="fab fa-linkedin"></i>
+      
+        </a>
+      </div>
+    </div>
+
+    <!-- Message Box -->
+    <div class="card message-box">
+      <h4>Send a Message</h4>
+      <form id="contactForm" method="POST" action="https://formspree.io/f/xannzqyj">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="text" name="subject" placeholder="Subject" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="send-btn">Send Message</button>
+      </form>
+      <div id="messageResponse" style="margin-top: 10px; text-align: center; display: none;"></div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>@ 2026 Nagadasari chiru kumar</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
